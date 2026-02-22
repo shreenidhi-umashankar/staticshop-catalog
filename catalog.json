@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "email": "23f3003614@ds.study.iitm.ac.in",
+    "version": "5a75ec2c"
+  },
+  "products": [
+    { "id": "prod-5a75ec2c-001", "name": "Elite Item 1", "category": "clothing", "price": 384.85, "stock": 170, "rating": 2.4 },
+    { "id": "prod-5a75ec2c-002", "name": "Standard Item 2", "category": "books", "price": 22.12, "stock": 71, "rating": 2.5 },
+    { "id": "prod-5a75ec2c-003", "name": "Elite Item 3", "category": "home", "price": 302.97, "stock": 135, "rating": 1.9 },
+    { "id": "prod-5a75ec2c-004", "name": "Standard Item 4", "category": "home", "price": 350.14, "stock": 73, "rating": 1.3 },
+    { "id": "prod-5a75ec2c-005", "name": "Elite Item 5", "category": "electronics", "price": 294.02, "stock": 190, "rating": 1 },
+    { "id": "prod-5a75ec2c-006", "name": "Standard Item 6", "category": "electronics", "price": 230.13, "stock": 131, "rating": 1 },
+    { "id": "prod-5a75ec2c-007", "name": "Premium Item 7", "category": "home", "price": 295.48, "stock": 174, "rating": 4.6 },
+    { "id": "prod-5a75ec2c-008", "name": "Pro Item 8", "category": "electronics", "price": 459.96, "stock": 174, "rating": 4.8 },
+    { "id": "prod-5a75ec2c-009", "name": "Pro Item 9", "category": "clothing", "price": 157.61, "stock": 71, "rating": 1.9 },
+    { "id": "prod-5a75ec2c-010", "name": "Pro Item 10", "category": "electronics", "price": 388.77, "stock": 181, "rating": 3.3 },
+    { "id": "prod-5a75ec2c-011", "name": "Premium Item 11", "category": "electronics", "price": 76.56, "stock": 197, "rating": 2.9 },
+    { "id": "prod-5a75ec2c-012", "name": "Pro Item 12", "category": "clothing", "price": 346.11, "stock": 61, "rating": 3 },
+    { "id": "prod-5a75ec2c-013", "name": "Pro Item 13", "category": "clothing", "price": 469.43, "stock": 104, "rating": 4.6 },
+    { "id": "prod-5a75ec2c-014", "name": "Standard Item 14", "category": "clothing", "price": 372.42, "stock": 58, "rating": 2.1 },
+    { "id": "prod-5a75ec2c-015", "name": "Pro Item 15", "category": "home", "price": 56.29, "stock": 71, "rating": 4.9 }
+  ],
+  "aggregations": {
+    "clothing": {
+      "count": 5,
+      "inventoryValue": 168148.60
+    }
+  }
+}
